@@ -33,9 +33,6 @@ export function Footer() {
               <Link href="/events" className="hover:no-underline hover:text-white">
                 Events
               </Link>
-              <Link href="/about" className="hover:no-underline hover:text-white">
-                About
-              </Link>
               <Link href="/resources" className="hover:no-underline hover:text-white  ">
                 Resources
               </Link>

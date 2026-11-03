@@ -1,15 +1,10 @@
 import { Hero } from "@/components/sections/Hero";
 import { LenisProvider } from "@/components/LenisProvider";
 import SoundOnScroll from "@/components/SoundOnScroll/SoundOnScroll";
-import { ARTISTS_DATA } from "@/components/sections/Artists";
-import { ArtistCarousel } from "@/components/ArtistCarousel";
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
 // Lazy load below-the-fold components
-const Intro = dynamic(() => import("@/components/sections/Intro").then(mod => ({ default: mod.Intro })), { ssr: true });
-const DisclaimerSection = dynamic(() => import("@/components/sections/Disclaimer").then(mod => ({ default: mod.default })), { ssr: true });
-const StoreActivities = dynamic(() => import("@/components/sections/Activities").then(mod => ({ default: mod.StoreActivities })), { ssr: true });
 const ProductsShowcase = dynamic(() => import("@/components/sections/Products").then(mod => ({ default: mod.ProductsShowcase })), { ssr: true });
 const Review = dynamic(() => import("@/components/sections/Review").then(mod => ({ default: mod.Review })), { ssr: true });
 const Influencers = dynamic(() => import("@/components/sections/Influencers"), { ssr: true });
@@ -17,7 +12,7 @@ const Contact = dynamic(() => import("@/components/sections/Contact").then(mod =
 
 export const metadata: Metadata = {
   title: "Ecclection | Local Art & Community Vibe in Portage Park, Chicago",
-  description: "A vibrant local variety shop in Portage Park, Chicago featuring vintage treasures, handmade art, locally crafted finds, and community events. Supporting local artists and building community connections. Items starting at $1!",
+  description: "A vibrant local variety shop in Portage Park, Chicago featuring vintage treasures, handmade art, locally crafted finds, and community events. Supporting local artists and building community connections. Fun finds starting at just 95 cents!",
   keywords: [
     "Ecclection",
     "Portage Park Chicago",
@@ -57,7 +52,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ecclection | Local Art & Community Vibe in Portage Park, Chicago",
-    description: "A vibrant local variety shop featuring vintage treasures, handmade art, and community events. Items starting at $1!",
+    description: "A vibrant local variety shop featuring vintage treasures, handmade art, and community events. Fun finds starting at just 95 cents!",
     images: ["https://ecclection.com/og-image.jpg"],
     creator: "@Ecclectionchicago",
   },
@@ -78,19 +73,6 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePage() {
-  const artistsForCarousel = ARTISTS_DATA.map((a, idx) => ({
-    id: typeof a.id === "number" ? a.id : idx,
-    name: a.name ?? a.title ?? "Untitled",
-    specialty: a.specialty,
-    bio: a.bio ?? a.description ?? a.text ?? "",
-    image: a.image,
-    featured: !!a.featured,
-    social: {
-      instagram: a.social?.instagram,
-      website: a.social?.website
-    }
-  }));
-
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://ecclection.com";
 
   const breadcrumbSchema = {
@@ -117,10 +99,6 @@ export default async function HomePage() {
       <LenisProvider />
       <SoundOnScroll />
       <Hero  />
-      <Intro />
-      <ArtistCarousel artists={artistsForCarousel} />
-      
-      <StoreActivities />
       <ProductsShowcase />
       <Review />
       <Influencers />

@@ -46,7 +46,6 @@ export function Header() {
           <nav className="nav-links">
             <Link href="/">Home</Link>
             <Link href="/events">Events</Link>
-            <Link href="/about">About</Link>
             <Link href="/resources">Resources</Link>
           </nav>
           <div className="contact-mini hidden md:block">
@@ -111,13 +110,6 @@ export function Header() {
                 className="mobile-nav-link font-brand"
               >
                 Events
-              </Link>
-              <Link
-                href="/about"
-                onClick={closeMobileMenu}
-                className="mobile-nav-link font-brand"
-              >
-                About
               </Link>
               <Link
                 href="/resources"

@@ -15,7 +15,7 @@ export function ProductsShowcase() {
     },
     {
       title: "Cool clothing corner",
-      description: "Curated “Cool clothing  Corner” where we feature hip, designer, vintage & (mostly black) clothing with all inclusive sizing from XS-XXXL",
+      description: "Curated “Cool Clothing Corner” where we feature hip, designer, vintage & (mostly black) clothing with all inclusive sizing from XS-XXXL",
       image: "",
       video: "/products/shirts.mp4",
     },

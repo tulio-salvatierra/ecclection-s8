@@ -12,7 +12,6 @@ ${SITE_URL}
 
 ## Key Pages
 - Home: ${SITE_URL}
-- About: ${SITE_URL}/about
 - Events: ${SITE_URL}/events
 - Resources: ${SITE_URL}/resources
 

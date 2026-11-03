@@ -24,6 +24,10 @@ const nextConfig = {
   },
   // Optimize production builds
   productionBrowserSourceMaps: false,
+  // About page was folded into the homepage (round 1, Nov 2026)
+  async redirects() {
+    return [{ source: '/about', destination: '/', permanent: true }];
+  },
   // Headers for caching and performance
   async headers() {
     return [

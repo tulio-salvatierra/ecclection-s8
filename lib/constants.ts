@@ -44,13 +44,13 @@ export const BUSINESS_INFO = {
   // Opening hours — single source of truth for store hours across the whole site.
   // Feeds the schema.org LocalBusiness JSON-LD (layout.tsx) AND the human-readable
   // hours shown in Footer.tsx / Contact.tsx via getGroupedHoursDisplay() below.
-  // Confirmed with Tulio 2026-09-08. Update here only — never hardcode hours elsewhere.
+  // Confirmed by Julie 2026-10-31 (holiday hours coming soon). Update here only — never hardcode hours elsewhere.
   openingHours: {
     Monday: null,
     Tuesday: null,
-    Wednesday: { opens: "12:00", closes: "18:00" },
-    Thursday: { opens: "12:00", closes: "18:00" },
-    Friday: { opens: "12:00", closes: "18:00" },
+    Wednesday: { opens: "11:00", closes: "17:00" },
+    Thursday: { opens: "11:00", closes: "17:00" },
+    Friday: { opens: "11:00", closes: "19:00" },
     Saturday: { opens: "11:00", closes: "17:00" },
     Sunday: { opens: "11:00", closes: "17:00" },
   },
