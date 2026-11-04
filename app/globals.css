@@ -383,3 +383,15 @@
     transform: none;
   }
 }
+
+/* Heavy, straight lettering; reserve Pirata One for the Ecclection wordmark. */
+.font-heading {
+  font-family: var(--font-normal, "Raleway"), system-ui, sans-serif;
+  font-weight: 800;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6, button, .btn, [role="button"], .nav-links a {
+    font-weight: 800;
+  }
+}

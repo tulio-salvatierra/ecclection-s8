@@ -17,13 +17,13 @@ export function renderPunkTitle(
   // Deterministic jitter angles to avoid SSR/CSR mismatch
   const angles = [-6, -3, 0, 3, 6, -4, 2, -2, 4];
   return (
-    <h1 className={`${size} font-bold font-brand mb-4 text-center ${textColor} ${className}`}>
+    <h1 className={`${size} font-bold font-heading mb-4 text-center ${textColor} ${className}`}>
       {words.map((word, idx) => {
         const angle = angles[idx % angles.length];
         return (
           <span
             key={`w-${idx}`}
-            className="inline-block mr-2 md:mr-3 px-2 md:px-3 py-1 md:py-2 bg-cyan-600 text-black rounded-[3px] border-2 border-black shadow-[3px_3px_0_0_#000]"
+            className={`inline-block mr-2 md:mr-3 px-2 md:px-3 py-1 md:py-2 bg-cyan-600 text-black rounded-[3px] border-2 border-black shadow-[3px_3px_0_0_#000] ${word === "Ecclection" ? "font-brand" : ""}`}
             style={{ transform: `rotate(${angle}deg)` }}
           >
             {word}
@@ -64,7 +64,7 @@ export function renderPunkHeading(
   const fontWeight = variant === "large" ? "font-bold" : "font-semibold";
   
   return (
-    <h2 className={`${size} ${fontWeight} font-brand mb-3 ${textColor} ${className}`}>
+    <h2 className={`${size} ${fontWeight} font-heading mb-3 ${textColor} ${className}`}>
       {words.map((word, idx) => {
         const angle = angles[idx % angles.length];
         return (

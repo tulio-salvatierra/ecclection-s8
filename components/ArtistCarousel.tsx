@@ -82,7 +82,7 @@ export function ArtistCarousel({ artists }: ArtistCarouselProps) {
         <div className="relative flex items-center justify-center">
           {/* Vertical Text */}
           <div className=" absolute left-0 top-1/2 -translate-y-1/2 -rotate-90 origin-center">
-            <p className="font-brand text-lg tracking-wide text-white uppercase ml-4 whitespace-nowrap">
+            <p className="font-heading text-lg tracking-wide text-white uppercase ml-4 whitespace-nowrap">
               Meet the Artists
             </p>
           </div>
@@ -112,7 +112,7 @@ export function ArtistCarousel({ artists }: ArtistCarouselProps) {
 
         {/* Right: Text Content with Transition */}
         <div className="flex flex-col justify-center space-y-6 h-[600px]">
-          <p className="font-brand text-sm tracking-wide text-cyan-400 uppercase">
+          <p className="font-heading text-sm tracking-wide text-cyan-400 uppercase">
             Featured Artists
           </p>
 
@@ -120,7 +120,7 @@ export function ArtistCarousel({ artists }: ArtistCarouselProps) {
             key={`content-${currentIndex}`}
             className="animate-in slide-in-from-right-4 duration-500"
           >
-            <h2 className="font-brand text-4xl md:text-5xl lg:text-6xl text-cyan-500 leading-tight text-balance mb-6">
+            <h2 className="font-heading text-4xl md:text-5xl lg:text-6xl text-cyan-500 leading-tight text-balance mb-6">
               {currentArtist.name}
             </h2>
 

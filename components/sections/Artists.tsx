@@ -124,7 +124,7 @@ export function Artists({ className = "", data }: ArtistsProps) {
   return (
     <section className={`container section-pad ${className}`}>
       <div className="text-center mb-12">
-        <h2 className="text-5xl md:text-5xl font-bold text-cyan-500 font-brand mb-4">
+        <h2 className="text-5xl md:text-5xl font-bold text-cyan-500 font-heading mb-4">
           Featured Artists
         </h2>
         {/* Section description removed; can add static description here if desired */}
@@ -160,14 +160,14 @@ export function Artists({ className = "", data }: ArtistsProps) {
                 </div>
 
                 <div className="p-6">
-                  <h3 className="text-xl font-semibold text-black font-brand mb-1">
+                  <h3 className="text-xl font-semibold text-black font-heading mb-1">
                     {displayName}
                   </h3>
 
                   {artist.specialty && (
                     <Badge
                       variant="outline"
-                      className="mb-3 text-lg bg-cyan-100 text-black font-brand"
+                      className="mb-3 text-lg bg-cyan-100 text-black font-heading"
                     >
                       {artist.specialty}
                     </Badge>
@@ -202,7 +202,7 @@ export function Artists({ className = "", data }: ArtistsProps) {
         <a href="/artists">
           <Button
             size="lg"
-            className="bg-cyan-500 text-lg p-8 shadow-lg border-2 border-black text-black hover:bg-cyan-200 font-brand"
+            className="bg-cyan-500 text-lg p-8 shadow-lg border-2 border-black text-black hover:bg-cyan-200 font-heading"
             variant="outline"
           >
             View All Artists

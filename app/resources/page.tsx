@@ -181,20 +181,20 @@ export default function CommunityResourcesPage() {
               className="p-6 rounded-lg bg-cyan-500 border-2 border-black shadow-[6px_6px_0_0_#000] hover:shadow-[4px_4px_0_0_#000] hover:translate-x-[2px] hover:translate-y-[2px] transition-all group"
             >
               <div className="flex items-start justify-between mb-4">
-                <span className="text-xs tracking-wide uppercase text-black font-brand">
+                <span className="text-xs tracking-wide uppercase text-black font-heading">
                   {org.category}
                 </span>
                 <ExternalLink className="w-4 h-4 text-black opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
 
-              <h2 className="text-xl font-semibold text-black font-brand mb-4">
+              <h2 className="text-xl font-semibold text-black font-heading mb-4">
                 {org.title}
               </h2>
               <a
                 href={org.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-lg font-brand text-black hover:text-gray-700 transition-colors group/link"
+                className="inline-flex items-center gap-2 text-lg font-heading text-black hover:text-gray-700 transition-colors group/link"
               >
                 Visit Organization
                 <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
@@ -230,13 +230,13 @@ export default function CommunityResourcesPage() {
               className="p-6 rounded-lg bg-cyan-500 border-2 border-black shadow-[6px_6px_0_0_#000] hover:shadow-[4px_4px_0_0_#000] hover:translate-x-[2px] hover:translate-y-[2px] transition-all group"
             >
               <div className="flex items-start justify-between mb-4">
-                <span className="text-xs tracking-wide uppercase text-black font-brand">
+                <span className="text-xs tracking-wide uppercase text-black font-heading">
                   {resource.category}
                 </span>
                 <ExternalLink className="w-4 h-4 text-black opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
 
-              <h2 className="text-xl font-semibold text-black font-brand mb-4">
+              <h2 className="text-xl font-semibold text-black font-heading mb-4">
                 {resource.title}
               </h2>
 
@@ -248,7 +248,7 @@ export default function CommunityResourcesPage() {
                 href={resource.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-lg font-brand text-black hover:text-gray-700 transition-colors group/link"
+                className="inline-flex items-center gap-2 text-lg font-heading text-black hover:text-gray-700 transition-colors group/link"
               >
                 Visit Resource
                 <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
@@ -269,13 +269,13 @@ export default function CommunityResourcesPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="tel:988"
-              className="px-8 py-4 border-2 border-cyan-600 text-cyan-600 hover:bg-cyan-600 hover:text-black transition-colors text-sm font-brand tracking-wide uppercase rounded-lg"
+              className="px-8 py-4 border-2 border-cyan-600 text-cyan-600 hover:bg-cyan-600 hover:text-black transition-colors text-sm font-heading tracking-wide uppercase rounded-lg"
             >
               Call 988 - Suicide & Crisis Lifeline
             </a>
             <a
               href="sms:741741&body=HOME"
-              className="px-8 py-4 bg-cyan-600 text-black hover:bg-cyan-500 transition-colors text-sm font-brand tracking-wide uppercase rounded-lg"
+              className="px-8 py-4 bg-cyan-600 text-black hover:bg-cyan-500 transition-colors text-sm font-heading tracking-wide uppercase rounded-lg"
             >
               Text HOME to 741741
             </a>
@@ -288,7 +288,7 @@ export default function CommunityResourcesPage() {
         <div className="max-w-7xl mx-auto">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-sm font-brand text-cyan-400 hover:text-cyan-300 transition-colors"
+            className="inline-flex items-center gap-2 text-sm font-heading text-cyan-400 hover:text-cyan-300 transition-colors"
           >
             <ArrowRight className="w-4 h-4 rotate-180" />
             Back to Home

@@ -94,7 +94,7 @@ export function Review() {
     <section ref={ref} className="py-16 px-4 md:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="mb-12">
-          <h2 className="font-brand text-center text-4xl md:text-5xl text-cyan-500 mb-4">Press & Reviews</h2>
+          <h2 className="font-heading text-center text-4xl md:text-5xl text-cyan-500 mb-4">Press & Reviews</h2>
           <p className="ftext-white text-lg max-w-2xl mx-auto text-center">What they're saying about us</p>
         </div>
 {featuredArticle.map((article, index) => (
@@ -121,15 +121,15 @@ export function Review() {
                   />
                 </div>
               )}
-              <div className="fade-in absolute top-4 left-4 bg-accent text-background px-3 py-1 text-md font-brand uppercase tracking-wider">
+              <div className="fade-in absolute top-4 left-4 bg-accent text-background px-3 py-1 text-md font-heading uppercase tracking-wider">
                 Featured
               </div>
             </div>
             <div className="p-8 md:p-10 flex flex-col justify-center">
-              <span className="text-white text-sm font-brand uppercase tracking-wider mb-3">
+              <span className="text-white text-sm font-heading uppercase tracking-wider mb-3">
                 {article.publication}
               </span>
-              <h3 className="font-brand text-cyan-500 text-3xl md:text-4xl font-bold mb-4 leading-tight">
+              <h3 className="font-heading text-cyan-500 text-3xl md:text-4xl font-bold mb-4 leading-tight">
                 {article.title}
               </h3>
               <p className="text-white leading-relaxed mb-6 text-lg">{article.excerpt}</p>
@@ -137,7 +137,7 @@ export function Review() {
                 <time className="text-white text-sm">{article.date}</time>
                 <a
                   href={article.url}
-                  className="bg-accent hover:bg-accent/90 text-accent-foreground text-base md:text-lg p-2 font-brand tracking-wide border-2 border-black shadow-[3px_3px_0_0_#000] hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
+                  className="bg-accent hover:bg-accent/90 text-accent-foreground text-base md:text-lg p-2 font-heading tracking-wide border-2 border-black shadow-[3px_3px_0_0_#000] hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
                 >
                   Read Full Article
                 </a>
@@ -151,12 +151,12 @@ export function Review() {
 
         <div className="mb-12">
           <div className="flex items-center justify-between mb-6">
-            <h3 className="font-brand text-2xl md:text-3xl font-bold text-cyan-500">Google Reviews</h3>
+            <h3 className="font-heading text-2xl md:text-3xl font-bold text-cyan-500">Google Reviews</h3>
             <a
               href="https://www.google.com/maps/place/Ecclection/@41.9528405,-87.7812916,940m/data=!3m1!1e3!4m8!3m7!1s0x880fcbaefc6b5d6f:0xb8883b1b82dc506e!8m2!3d41.9528405!4d-87.7787167!9m1!1b1!16s%2Fg%2F11vf1t1fyl?entry=ttu&g_ep=EgoyMDI1MTEwMi4wIKXMDSoASAFQAw%3D%3D"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-accent hover:bg-accent/90 text-accent-foreground text-base md:text-lg p-4 font-brand tracking-wide border-2 border-black shadow-[3px_3px_0_0_#000] hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
+              className="bg-accent hover:bg-accent/90 text-accent-foreground text-base md:text-lg p-4 font-heading tracking-wide border-2 border-black shadow-[3px_3px_0_0_#000] hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
             >
               View All Reviews
             </a>
@@ -183,7 +183,7 @@ export function Review() {
          <div className="mt-12 text-center  border-cyan-500 pt-8">
           <Button
             size="lg"
-            className="bg-accent fade-in hover:bg-accent/90 text-accent-foreground text-base md:text-lg px-8 py-6 font-brand tracking-wide border-2 border-black shadow-[3px_3px_0_0_#000] hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
+            className="bg-accent fade-in hover:bg-accent/90 text-accent-foreground text-base md:text-lg px-8 py-6 font-heading tracking-wide border-2 border-black shadow-[3px_3px_0_0_#000] hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
           >
             COME VISIT TODAY!
           </Button>

@@ -4,7 +4,7 @@ export default function DisclaimerSection() {
   return (
     <section className="w-full h-auto py-12 border-t-2 border-b-2 border-black bg-black/30 backdrop-blur-2xl">
       <div className="sm:w-1/2 mx-auto p-8 rounded-lg shadow bg-cyan-500">
-        <h2 className="font-brand text-2xl mb-3 text-black">
+        <h2 className="font-heading text-2xl mb-3 text-black">
           About our artwork & AI
         </h2>
 

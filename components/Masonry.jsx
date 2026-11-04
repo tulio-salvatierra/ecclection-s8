@@ -17,13 +17,13 @@ function Masonry() {
   return (
     <section ref={rootRef} className="mwg_effect020 spawn-images-root" style={{ backgroundImage: 'url("/texture.jpg")' }}>
       <div className="container mx-auto py-20 px-4 relative z-10 w-screen">
-        <div className="header font-brand flex justify-between mb-8">
+        <div className="header font-heading flex justify-between mb-8">
           <p className="text-4xl">DIVERSITY</p>
           <p className="text-4xl">INCLUSION</p>
           <p className="text-4xl">HUMAN</p>
           <p className="text-4xl">ART</p>
         </div>
-        <p className="font-brand sm:text-9xl text-6xl text-center text-cyan-500">Empowering human creativity, connection inclusion and sustainability</p>
+        <p className="font-heading sm:text-9xl text-6xl text-center text-cyan-500">Empowering human creativity, connection inclusion and sustainability</p>
         <p className="text-secondary text-center mt-8 max-w-3xl mx-auto">
           We also have. few more tricks under our sleeve & like to mix things up a bit.
         </p>

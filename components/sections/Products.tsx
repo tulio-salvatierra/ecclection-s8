@@ -38,7 +38,7 @@ export function ProductsShowcase() {
     <section ref={ref} className="py-16 px-4 mt-18 md:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="mb-12 text-center">
-          <h2 className="fade-in font-brand text-cyan-500 text-4xl md:text-5xl mb-4">
+          <h2 className="fade-in font-heading text-cyan-500 text-4xl md:text-5xl mb-4">
             Curated Treasures & Curious Finds
           </h2>
           <p className="fade-in text-white text-md sm:max-w-1/2 text-left mx-auto">
@@ -80,7 +80,7 @@ export function ProductsShowcase() {
                 )}
               </div>
               <div className="absolute bottom-0 left-0 right-0 p-2 bg-black bg-opacity-70">
-                <h3 className="font-brand text-cyan-500 sm:text-2xl font-bold sm:mb-2">
+                <h3 className="font-heading text-cyan-500 sm:text-2xl font-bold sm:mb-2">
                   {category.title}
                 </h3>
                 <p className="text-white text-lg hidden sm:block">{category.description}</p>

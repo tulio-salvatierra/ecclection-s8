@@ -100,26 +100,26 @@ export function Header() {
               <Link
                 href="/"
                 onClick={closeMobileMenu}
-                className="mobile-nav-link font-brand"
+                className="mobile-nav-link font-heading"
               >
                 Home
               </Link>
               <Link
                 href="/events"
                 onClick={closeMobileMenu}
-                className="mobile-nav-link font-brand"
+                className="mobile-nav-link font-heading"
               >
                 Events
               </Link>
               <Link
                 href="/resources"
                 onClick={closeMobileMenu}
-                className="mobile-nav-link font-brand"
+                className="mobile-nav-link font-heading"
               >
                 Resources
               </Link>
               <a
-                className="btn mobile-visit-btn mt-4 font-brand rounded-md p-4"
+                className="btn mobile-visit-btn mt-4 font-heading rounded-md p-4"
                 href="https://maps.app.goo.gl/ZMgVyGzAmNvomLMcA"
                 onClick={closeMobileMenu}
               >

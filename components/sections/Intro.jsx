@@ -34,12 +34,12 @@ export function Intro() {
         <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 max-w-7xl mx-auto">
           <div className="flex-1">
             <div className="mb-8 md:mb-12">
-              <span className="inline-block border border-primary-foreground px-4 py-2 text-base md:text-lg font-brand rounded-sm tracking-wider">
+              <span className="inline-block border border-primary-foreground px-4 py-2 text-base md:text-lg font-heading rounded-sm tracking-wider">
                 SINCE 2023
               </span>
             </div>
 
-            <h2 className="text-5xl font-brand md:text-7xl lg:text-8xl font-black text-cyan-500 leading-none tracking-wider mb-8 md:mb-12 text-balance">
+            <h2 className="text-5xl font-heading md:text-7xl lg:text-8xl font-black text-cyan-500 leading-none tracking-wider mb-8 md:mb-12 text-balance">
               WE ARE ECCLECTION
             </h2>
 
@@ -65,7 +65,7 @@ export function Intro() {
               >
                 <Button
                   size="lg"
-                  className="bg-cyan-500 hover:bg-accent/90 text-accent-foreground text-base md:text-lg px-8 py-6 font-brand tracking-wide"
+                  className="bg-cyan-500 hover:bg-accent/90 text-accent-foreground text-base md:text-lg px-8 py-6 font-heading tracking-wide"
                 >
                   JUST COME IN ALREADY!
                 </Button>
@@ -73,7 +73,7 @@ export function Intro() {
             </div>
 
             <div className="mt-20 md:mt-32 fade-in ">
-              <p className="text-xl font-brand tracking-widest uppercase">
+              <p className="text-xl font-heading tracking-widest uppercase">
                 where community meets art, odd or forgotten treasures & good
                 vibes
               </p>

@@ -19,7 +19,7 @@ export default function PantriesSection({
       <div className="grid grid-cols-1 sm:w-1/2 mx-auto gap-6">
         {Object.entries(byNeighborhood).map(([neighborhood, pantries]) => (
           <div key={neighborhood}>
-            <h3 className="text-2xl font-brand text-white mb-4">
+            <h3 className="text-2xl font-heading text-white mb-4">
               {neighborhood}
             </h3>
 
@@ -29,7 +29,7 @@ export default function PantriesSection({
                   key={neighborhood + idx}
                   className="p-6 rounded-lg text-left bg-cyan-500 border-2 border-black shadow-[6px_6px_0_0_#000] hover:shadow-[4px_4px_0_0_#000] hover:translate-x-[2px] hover:translate-y-[2px] transition-all group"
                 >
-                  <p className="font-brand text-black text-lg">{p.organization}</p>
+                  <p className="font-heading text-black text-lg">{p.organization}</p>
 
                   {p.address && (
                     <p className="sm:text-lg text-xs text-gray-700">
@@ -53,7 +53,7 @@ export default function PantriesSection({
                     <p className="sm:text-lg text-xs text-blue-600 underline mx-auto">
                       <button
                         onClick={() => window.open(p.website, "_blank")}
-                        className="mx-auto inline-block my-4 px-4 py-2 bg-cyan-500 text-black font-brand text-lg rounded-lg border-2 border-black shadow-[4px_4px_0_0_#000] hover:shadow-[2px_2px_0_0_#000] hover:translate-x-[2px] hover:translate-y-[2px] transition-all"
+                        className="mx-auto inline-block my-4 px-4 py-2 bg-cyan-500 text-black font-heading text-lg rounded-lg border-2 border-black shadow-[4px_4px_0_0_#000] hover:shadow-[2px_2px_0_0_#000] hover:translate-x-[2px] hover:translate-y-[2px] transition-all"
                       >
                         Visit website
                       </button>

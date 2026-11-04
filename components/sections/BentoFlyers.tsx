@@ -54,7 +54,7 @@ export function FlyersBento() {
           </div><div className="mt-12 text-center col-span-1 sm:col-span-6">
         <Badge
           variant="secondary"
-          className="w-auto text-4xl sm:text-4xl md:text-4xl lg:text-6xl px-4 py-2 bg-cyan-600 border-2 border-black shadow-[4px_4px_0_0_#000] font-brand"
+          className="w-auto text-4xl sm:text-4xl md:text-4xl lg:text-6xl px-4 py-2 bg-cyan-600 border-2 border-black shadow-[4px_4px_0_0_#000] font-heading"
         >
           More Resources Below
         </Badge>

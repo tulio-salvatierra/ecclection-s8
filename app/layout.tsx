@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { Header } from "@/components/sections/Header";
 
 import { ClientEffects } from "@/components/SoundOnScroll/ClientFX";
-import { Inter, Quintessential, Raleway, Pirata_One } from "next/font/google";
+import { Inter, Raleway, Pirata_One } from "next/font/google";
 import { SOCIAL_URLS, BUSINESS_INFO } from "@/lib/constants";
 import { PreloadBackground } from "@/components/PreloadBackground";
 import { Footer } from "@/components/sections/Footer";
@@ -22,16 +22,6 @@ const inter = Inter({
   weight: ["400", "500", "600", "700"],
 });
 
-const quintessential = Quintessential({
-  subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-brand",
-  display: "swap",
-  preload: false, // Not used on the site; don't spend the first load on it
-  fallback: ["serif"],
-  adjustFontFallback: true,
-});
-
 const raleway = Raleway({
   subsets: ["latin"],
   variable: "--font-normal",
@@ -39,7 +29,7 @@ const raleway = Raleway({
   preload: true, // Body text font: load it up front so text doesn't jump
   fallback: ["system-ui", "sans-serif"],
   adjustFontFallback: true,
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700", "800", "900"],
 });
 
 // Alternate brand font for testing/toggling - lazy load
@@ -240,7 +230,7 @@ function gtag(){window.dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-74THRY1J4T');`}
       </Script>
-      <body className={`${inter.variable} ${quintessential.variable} ${raleway.variable} ${pirataOne.variable}`}>
+      <body className={`${inter.variable} ${raleway.variable} ${pirataOne.variable}`}>
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-PPFKH2BW"

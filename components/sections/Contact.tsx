@@ -39,14 +39,14 @@ export function Contact({
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {/* Contact Information */}
         <Card className="p-8 bg-cyan-600 border-2 border-black shadow-[6px_6px_0_0_#000]">
-          <h3 className="text-2xl font-semibold text-black font-brand mb-6">
+          <h3 className="text-2xl font-semibold text-black font-heading mb-6">
             Contact Information
           </h3>
           <p className="mb-4 text-black text-left text-sm sm:text-md">
           Text or email us anytime, or just come in for a good old conversation, that’s our preferred a communication. Humans interacting with other humans- what a concept!
           </p>
           <div className="space-y-4">
-            <p className="font-medium text-black font-brand text-left text-sm sm:text-md">Store Hours:</p>
+            <p className="font-medium text-black font-heading text-left text-sm sm:text-md">Store Hours:</p>
             {getGroupedHoursDisplay().map((line) => (
               <p key={line} className="text-black font-bold text-left text-sm sm:text-md">
                 {line}
@@ -71,7 +71,7 @@ export function Contact({
               </div>
 
               <div>
-                <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-brand">Phone</p>
+                <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-heading">Phone</p>
                 <a
                   href={`sms:${BUSINESS_INFO.phone.replace(/[^+\d]/g, "")}`}
                   className="font-bold text-black hover:text-gray-700 transition-colors text-left text-sm sm:text-md"
@@ -98,7 +98,7 @@ export function Contact({
                 </svg>
               </div>
               <div>
-                <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-brand">Email</p>
+                <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-heading">Email</p>
                 <a
                   href={`mailto:${BUSINESS_INFO.email}`}
                   className="font-bold text-black hover:text-gray-700 transition-colors text-left text-sm sm:text-md"
@@ -131,7 +131,7 @@ export function Contact({
                 </svg>
               </div>
               <div>
-                <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-brand">Address</p>
+                <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-heading">Address</p>
                 <p className="font-bold text-black text-left text-sm sm:text-md">
                   {BUSINESS_INFO.address.street}, {BUSINESS_INFO.address.city}, {BUSINESS_INFO.address.state} {BUSINESS_INFO.address.zip}
                 </p>

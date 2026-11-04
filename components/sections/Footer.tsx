@@ -23,7 +23,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* Navigation Links */}
           <div>
-            <h3 className="mb-4 text-lg font-semibold font-brand">
+            <h3 className="mb-4 text-lg font-semibold font-heading">
               Navigation
             </h3>
             <nav className="flex flex-col gap-2 text-white">
@@ -41,7 +41,7 @@ export function Footer() {
 
           {/* Social Media Links */}
           <div>
-            <h3 className="mb-4 text-lg font-semibold font-brand">Follow Us</h3>
+            <h3 className="mb-4 text-lg font-semibold font-heading">Follow Us</h3>
             <div className="flex gap-4">
               <a
                 href={SOCIAL_URLS.instagram}
@@ -75,7 +75,7 @@ export function Footer() {
 
           {/* Address */}
           <div>
-            <h3 className="mb-4 text-lg font-semibold font-brand">Address</h3>
+            <h3 className="mb-4 text-lg font-semibold font-heading">Address</h3>
             <a href={SOCIAL_URLS.googleMaps}>
               <address className="not-italic leading-relaxed hover:text-white">
                 {BUSINESS_INFO.address.street}
@@ -88,7 +88,7 @@ export function Footer() {
 
           {/* Store Hours */}
           <div>
-            <h3 className="mb-4 text-lg font-semibold font-brand">
+            <h3 className="mb-4 text-lg font-semibold font-heading">
               Store Hours
             </h3>
             <ul className="space-y-1">
@@ -104,7 +104,7 @@ export function Footer() {
 
         {/* Copyright */}
         <div className="mt-12 border-t border-primary-foreground/20 pt-6 text-center text-sm">
-          <p className="font-brand">
+          <p className="font-heading">
             &copy; {new Date().getFullYear()} Ecclection
           </p>
           <p>

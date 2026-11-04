@@ -32,7 +32,7 @@ export function Hero() {
         <div className="relative grid h-full place-items-center text-center px-4">
           <div className="max-w-3xl fade-in">
             <a
-              className="relative z-20 inline-block p-8 mt-28 hover:rotate-[5deg] transition-all duration-300 col-span-2 mx-auto origin-top-left text-white font-brand text-2xl rounded-md bg-cyan-600/80"
+              className="relative z-20 inline-block p-8 mt-28 hover:rotate-[5deg] transition-all duration-300 col-span-2 mx-auto origin-top-left text-white font-heading text-2xl rounded-md bg-cyan-600/80"
               href="https://maps.app.goo.gl/ZMgVyGzAmNvomLMcA"
             >
               Delve into Ecclection!

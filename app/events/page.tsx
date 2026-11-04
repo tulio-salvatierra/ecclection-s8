@@ -98,7 +98,7 @@ export default function EventsPage() {
             <div className="bg-cyan-600 border-2 border-black rounded-lg p-6 shadow-[6px_6px_0_0_#000]">
               <div className="text-black leading-relaxed grid gap-4 sm:grid-cols-2 grid-cols-1">
                 <div>
-                <h2 className="font-brand text-black text-2xl md:text-3xl ">
+                <h2 className="font-heading text-black text-2xl md:text-3xl ">
                   Third Thursdays at Ecclection!
                 </h2>
                 <p className="text-sm sm:text-md text-black mx-auto leading-6 sm:my-8 my-4 justify-center">
@@ -145,7 +145,7 @@ export default function EventsPage() {
               <source src="/Artists_spot.mp4" type="video/mp4" />
             </video>
             <div className="relative z-10 rounded-md sm:w-1/2 p-2 sm:p-4 backdrop-blur-3xl">
-              <h2 className="text-xl sm:text-2xl md:text-3xl text-white font-brand">
+              <h2 className="text-xl sm:text-2xl md:text-3xl text-white font-heading">
                 Monthly Third Thursday Artist & Community Nights
               </h2>
               <p className="text-white leading-6  sm:text-sm text-xs  my-2 sm:my-4">
