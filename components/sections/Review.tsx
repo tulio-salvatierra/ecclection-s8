@@ -121,7 +121,7 @@ export function Review() {
                   />
                 </div>
               )}
-              <div className="fade-in absolute top-4 left-4 bg-accent text-background px-3 py-1 text-md font-heading uppercase tracking-wider">
+              <div className="fade-in absolute top-4 left-4 bg-[#a3235f] text-white px-3 py-1 text-md font-heading uppercase tracking-wider">
                 Featured
               </div>
             </div>
