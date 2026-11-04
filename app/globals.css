@@ -134,7 +134,7 @@
   body {
     @apply text-foreground font-sans;
     font-family: var(--font-normal, "Raleway"), system-ui, sans-serif;
-    background-image: url('/ecclection-bg.svg');
+    background-image: url('/ecclection-bg.webp');
     background-size: 140%;
     background-position: center;
     background-repeat: no-repeat;
@@ -324,7 +324,7 @@
 
 /* App-wide background styles */
 .app-bg {
-  background-image: url('/ecclection-bg.svg');
+  background-image: url('/ecclection-bg.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
