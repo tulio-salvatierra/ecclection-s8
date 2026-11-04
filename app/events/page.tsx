@@ -3,6 +3,7 @@ import dynamic from "next/dynamic";
 import { LenisProvider } from "@/components/LenisProvider";
 import { renderPunkTitle } from "@/lib/punk-typography";
 import Image from "next/image";
+import { BUSINESS_INFO } from "@/lib/constants";
 
 // Lazy load heavy components
 const Masonry = dynamic(() => import("@/components/Masonry"), { 
@@ -10,15 +11,14 @@ const Masonry = dynamic(() => import("@/components/Masonry"), {
   loading: () => <div className="h-64 flex items-center justify-center"><p className="text-white">Loading...</p></div>
 });
 
-const Stack = dynamic(() => import("@/components/Stack"), { ssr: false });
 
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Chicago Art Events (Bi‑Monthly) — Artist & Community Appreciation | Ecclection",
+    "Chicago Art Events (Monthly Third Thursday) — Artist & Community Appreciation | Ecclection",
   description:
-    "Join our bi‑monthly Artist & Community Appreciation nights in Portage Park, Chicago. Complimentary snacks & drinks and affordable vendor spaces for local artists. Community art events celebrating local makers and neighbors.",
+    "Join Third Thursdays at Ecclection every third Thursday except January, 6–9 PM, for local art, neighbors, complimentary snacks and beverages.",
   keywords: [
     "Chicago art events",
     "Portage Park events",
@@ -44,9 +44,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://ecclection.com/events",
     siteName: "Ecclection",
-    title: "Bi‑Monthly Artist & Community Appreciation — Ecclection",
+    title: "Monthly Third Thursday Artist & Community Appreciation — Ecclection",
     description:
-      "Community art events in Portage Park, Chicago with complimentary snacks & drinks and affordable vendor spaces. Join us for our bi-monthly celebration of local artists and community.",
+      "Third Thursdays in Portage Park: every third Thursday except January, 6–9 PM. Meet local artists and neighbors, with complimentary snacks and beverages.",
     images: [
       {
         url: "https://ecclection.com/og/events.png",
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bi‑Monthly Artist & Community Appreciation — Ecclection",
+    title: "Monthly Third Thursday Artist & Community Appreciation — Ecclection",
     description:
-      "Community art events in Portage Park, Chicago with complimentary snacks & drinks and affordable vendor spaces.",
+      "Third Thursdays at Ecclection: every third Thursday except January, 6–9 PM, with local art, neighbors, complimentary snacks and beverages.",
     images: ["https://ecclection.com/og/events.png"],
     creator: "@Ecclectionchicago",
   },
@@ -94,25 +94,17 @@ export default function EventsPage() {
         {/* Main Content Section */}
         <section className="">
           <div className="max-w-4xl mx-auto space-y-8">
-            {/* Upcoming Event (concrete date for SEO + visitors) */}
+            {/* Recurring monthly gathering */}
             <div className="bg-cyan-600 border-2 border-black rounded-lg p-6 shadow-[6px_6px_0_0_#000]">
               <div className="text-black leading-relaxed grid gap-4 sm:grid-cols-2 grid-cols-1">
                 <div>
                 <h2 className="font-brand text-black text-2xl md:text-3xl ">
-                  Artist & Community Appreciation Night — Dates announced on
-                  social media
+                  Third Thursdays at Ecclection!
                 </h2>
                 <p className="text-sm sm:text-md text-black mx-auto leading-6 sm:my-8 my-4 justify-center">
-                  At <strong>Ecclection</strong>, we believe art should connect
-                  you, surprise you and basically make your whole day better.
-                  We’re not just a shop in <strong>Portage Park</strong> — we’re
-                  a tiny WONDER-HUB where creativity, compassion and community
-                  swirl together in the most magical, chaotic, heart-squeezing
-                  way. Our philosophy is simple: celebrate our people, uplift
-                  our artists, honor every weird & wonderful story, and fill our
-                  events with laughter, kindness and those silly little moments
-                  that make you think, “Wow… that was actually really nice.”
+                  Good art, good company, and a little bit of everything in between! Join us every third Thursday of the month (except January) from 6 to 9 PM for a fun, funky, and friendly neighborhood gathering! Meet our local artists and artisans, meet your neighbors, enjoy complimentary snacks and beverages, browse unique treasures, have human conversations &amp; share some laughs!
                 </p>
+                <p className="text-black leading-6">Also enjoy event-only discounts, raffles, occasional door prizes, and surprise goodies. You never quite know what little something extra we might have up our sleeves!</p>
                 </div>
                 <div className="relative my-4 w-full aspect-video rounded-md overflow-hidden">
                   <Image
@@ -154,24 +146,10 @@ export default function EventsPage() {
             </video>
             <div className="relative z-10 rounded-md sm:w-1/2 p-2 sm:p-4 backdrop-blur-3xl">
               <h2 className="text-xl sm:text-2xl md:text-3xl text-white font-brand">
-                Bi-Monthly Artist & Community Nights
+                Monthly Third Thursday Artist & Community Nights
               </h2>
               <p className="text-white leading-6  sm:text-sm text-xs  my-2 sm:my-4">
-                Every event we host is crafted to spark connection, creativity
-                &amp; genuine human joy. From our{" "}
-                <strong>
-                  Bi-Monthly Artist &amp; Community Appreciation Nights
-                </strong>{" "}
-                to seasonal pop-ups &amp; quirky collabs, we LOVE bringing
-                neighbors, makers &amp; wanderers together in a spirit of
-                inclusion, sustainability &amp; good vibes all around. Our
-                gatherings celebrate art, kindness &amp; the magic that happens
-                when people show up for each other. Enjoy complimentary snacks
-                &amp; drinks on <strong>EVENT NIGHTS ONLY!</strong> Ask us about
-                affordable vendor spaces for artists &amp; makers. Every item we
-                feature is intentionally chosen, priced with our neighborhood in
-                mind, and displayed with love — no constant artist turnover,
-                just real support &amp; real community.
+                Every third Thursday of the month (except January), 6–9 PM. Good art, good company, and a little bit of everything in between!
               </p>
             </div>
           </div>
@@ -203,13 +181,17 @@ export default function EventsPage() {
           const eventSchema = {
             "@context": "https://schema.org",
             "@type": "Event",
-            name: "Bi‑Monthly Artist & Community Appreciation Event",
+            name: "Monthly Third Thursday Artist & Community Appreciation Event",
             description:
-              "Meet local artists, enjoy complimentary snacks & drinks, and discover affordable vendor spaces. In‑store only at Ecclection in Portage Park, Chicago.",
+              "Every third Thursday except January, 6–9 PM. Meet local artists and neighbors, enjoy complimentary snacks and beverages, and browse unique treasures at Ecclection.",
             eventSchedule: {
               "@type": "Schedule",
-              repeatFrequency: "P2M",
-              byDay: "https://schema.org/Saturday",
+              repeatFrequency: "P1M",
+              byDay: "https://schema.org/Thursday",
+              byMonthWeek: 3,
+              byMonth: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+              startTime: "18:00:00",
+              endTime: "21:00:00",
               scheduleTimezone: "America/Chicago",
             },
             location: {
@@ -217,11 +199,11 @@ export default function EventsPage() {
               name: "Ecclection",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "6059 W Irving Park Rd",
-                addressLocality: "Chicago",
-                addressRegion: "IL",
-                postalCode: "60634",
-                addressCountry: "US",
+                streetAddress: BUSINESS_INFO.address.street,
+                addressLocality: BUSINESS_INFO.address.city,
+                addressRegion: BUSINESS_INFO.address.state,
+                postalCode: BUSINESS_INFO.address.zip,
+                addressCountry: BUSINESS_INFO.address.country,
               },
             },
             organizer: {

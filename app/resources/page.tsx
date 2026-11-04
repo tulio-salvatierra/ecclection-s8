@@ -72,78 +72,24 @@ export const metadata: Metadata = {
 const localOrganizations = [
   {
     id: 1,
-    title: "Portage Cragin Counseling center",
+    title: "Portage Cragin Counseling Center",
     category: "Mental Health",
-    description:
-      "Provides affordable mental health services including individual, famAt the Portage Cragin Counseling Center, you will find addiction treatment and mental health services under one roof. We offer crisis services and adolescent services as well as support groups. Our goal is to get you into treatment quickly to start your healing journey.",
     link: "https://www.lssi.org/locations/portage-cragin-counseling-center/",
   },
   {
     id: 2,
     title: "SHIFT Behavioral Health",
-    category: "Food Security",
-    description:
-      "Our team is reimagining mental health care to be more accessible, proactive, and reflective of the real experiences of young people and families. Whether you’re dealing with a crisis or simply need someone to talk to, we offer same-day, in-person support in a setting that’s intentionally designed to feel comfortable and relaxed.",
+    category: "Mental Health",
     link: "https://www.shftbh.com/",
   },
 ];
 
 const resources = [
   {
-    title: "National Alliance on Mental Illness",
-    category: "Mental Health",
-    description:
-      "NAMI provides advocacy, education, support and public awareness so that all individuals and families affected by mental illness can build better lives.",
-    link: "https://www.nami.org",
-  },
-  {
-    title: "Feeding America",
-    category: "Food Security",
-    description:
-      "A nationwide network of food banks, food pantries and local meal programs that work together to end hunger in America.",
-    link: "https://www.feedingamerica.org",
-  },
-  {
-    title: "National Domestic Violence Hotline",
-    category: "Safety & Support",
-    description:
-      "24/7 confidential support for anyone experiencing domestic violence, seeking resources or information, or questioning unhealthy aspects of their relationship.",
-    link: "https://www.thehotline.org",
-  },
-  {
-    title: "Substance Abuse and Mental Health Services",
-    category: "Mental Health",
-    description:
-      "SAMHSA provides free, confidential support and treatment referral for individuals facing mental health and substance use disorders.",
-    link: "https://www.samhsa.gov",
-  },
-  {
-    title: "National Coalition for the Homeless",
-    category: "Housing",
-    description:
-      "Working to prevent and end homelessness while ensuring the immediate needs of those experiencing homelessness are met.",
-    link: "https://nationalhomeless.org",
-  },
-  {
     title: "211 Helpline",
     category: "General Support",
-    description:
-      "A free, confidential service that connects people with local resources for food, housing, employment, healthcare, and crisis support.",
+    description: "Find local help with food, housing and other everyday needs.",
     link: "https://www.211.org",
-  },
-  {
-    title: "Crisis Text Line",
-    category: "Crisis Support",
-    description:
-      "Free, 24/7 support for those in crisis. Text HOME to 741741 to connect with a trained Crisis Counselor.",
-    link: "https://www.crisistextline.org",
-  },
-  {
-    title: "United Way",
-    category: "Community Services",
-    description:
-      "Mobilizing communities to improve lives through education, income stability, and health initiatives.",
-    link: "https://www.unitedway.org",
   },
 ];
 
@@ -203,13 +149,11 @@ export default function CommunityResourcesPage() {
       <section className="container section-pad text-left">
         {renderPunkTitle("Community Resources", "text-4xl md:text-5xl", "mb-8")}
         <p className="text-lg text-white sm:w-1/2 mx-auto leading-5">
-          We believe in supporting our community. Below you'll find a curated
-          list of trusted organizations and resources dedicated to helping
-          individuals and families navigate challenging times.
+          Local organizations and food pantries serving Portage Park and the Northwest Side.
         </p>
         <br />
         <p className="text-lg text-left text-white sm:w-1/2 mx-auto leading-5">
-          We always offer complementary whistles, just step in and ask!
+          We always offer complimentary whistles, just step in and ask!
         </p>
       </section>
 
@@ -228,8 +172,7 @@ export default function CommunityResourcesPage() {
           "white"
         )}
         <p className="text-lg text-white sm:w-1/2 mx-auto leading-5 text-left mb-8">
-          In addition to national resources, here are some local organizations
-          in Portage Park that provide essential services to our community.
+          Mental health support in our community.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {localOrganizations.map((org) => (
@@ -247,9 +190,6 @@ export default function CommunityResourcesPage() {
               <h2 className="text-xl font-semibold text-black font-brand mb-4">
                 {org.title}
               </h2>
-              <p className="text-black text-lg leading-relaxed mb-6">
-                {org.description}
-              </p>
               <a
                 href={org.link}
                 target="_blank"
@@ -266,11 +206,9 @@ export default function CommunityResourcesPage() {
 
       <section>
         <div className="container section-pad text-center">
-          {renderPunkHeading("Helpful Resources", "text-2xl md:text-3xl", "mb-8", "text-black", "white")}
+          {renderPunkHeading("Neighborhood Food Pantries", "text-2xl md:text-3xl", "mb-8", "text-black", "white")}
           <p className="text-lg text-white sm:w-1/2 mx-auto text-left leading-5 mb-8">
-            Explore the following organizations that provide vital services in
-            mental health, food security, housing, and crisis support organized
-            by neighborhood.
+            Find a food pantry by neighborhood; contact the organization for current hours.
           </p>
           <PantriesSection />
         </div>
