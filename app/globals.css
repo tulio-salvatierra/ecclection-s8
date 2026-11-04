@@ -363,3 +363,20 @@
 .use-brand-alt .font-brand {
   font-family: var(--font-brand-alt);
 }
+
+/* Scroll reveal (see app/hooks/useFadeAnimtion.ts): short fade-up, below-the-fold only */
+.fx-pending {
+  opacity: 0;
+  transform: translateY(16px);
+}
+.fx-pending.fx-in {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.45s ease-out, transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx-pending {
+    opacity: 1;
+    transform: none;
+  }
+}

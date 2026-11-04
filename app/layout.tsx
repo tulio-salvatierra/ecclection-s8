@@ -28,7 +28,7 @@ const quintessential = Quintessential({
   weight: ["400"],
   variable: "--font-brand",
   display: "swap",
-  preload: true,
+  preload: false, // Not used on the site; don't spend the first load on it
   fallback: ["serif"],
   adjustFontFallback: true,
 });
@@ -37,7 +37,7 @@ const raleway = Raleway({
   subsets: ["latin"],
   variable: "--font-normal",
   display: "swap",
-  preload: false, // Not critical, can load later
+  preload: true, // Body text font: load it up front so text doesn't jump
   fallback: ["system-ui", "sans-serif"],
   adjustFontFallback: true,
   weight: ["400", "500", "600"],
@@ -48,8 +48,8 @@ const pirataOne = Pirata_One({
   weight: "400",
   subsets: ["latin"],
   variable: "--font-brand-alt",
-  display: "swap",
-  preload: false, // Not critical
+  display: "block", // Headline font: wait briefly instead of flashing a plain serif
+  preload: true,
   fallback: ["serif"],
   adjustFontFallback: true,
 });
