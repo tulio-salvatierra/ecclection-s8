@@ -68,7 +68,6 @@ export function ProductsShowcase() {
                     muted
                     playsInline
                     preload="metadata"
-                    loading="lazy"
                   />
                 ) : (
                   <Image

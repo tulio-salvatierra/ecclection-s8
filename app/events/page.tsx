@@ -139,7 +139,6 @@ export default function EventsPage() {
               muted
               playsInline
               preload="metadata"
-              loading="lazy"
               className="absolute inset-0 w-auto h-full object-cover rounded-md"
             >
               <source src="/Artists_spot.mp4" type="video/mp4" />
