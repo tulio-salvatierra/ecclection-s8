@@ -5,7 +5,7 @@ import { Card } from "@/components/ui/card";
 import React from "react";
 import { useFadeAnimation } from "@/app/hooks/useFadeAnimtion";
 import { renderPunkHeading } from "@/lib/punk-typography";
-import { getGroupedHoursDisplay } from "@/lib/constants";
+import { BUSINESS_INFO, SOCIAL_URLS, getGroupedHoursDisplay } from "@/lib/constants";
 
 interface ContactCard {
   title: string;
@@ -29,6 +29,7 @@ export function Contact({
   return (
     <section ref={ref} className={`fade-in container section-pad ${className}`}>
       <div className="text-center mb-12">
+        <p className="text-xl font-bold text-white mb-4">What are you waiting for?</p>
         {renderPunkHeading(heading, "text-3xl md:text-4xl", "mb-4 text-center", "text-black", "large")}
         <p className="text-sm sm:text-md text-white sm:w-1/2 mx-auto text-left">
           Have questions, want to collaborate, or just want to say hi? We LOVE hearing from our neighbors, artists, creators & curious wanderers. Text or email us anytime — it’s our favorite way to chat!
@@ -51,6 +52,7 @@ export function Contact({
                 {line}
               </p>
             ))}
+            <p className="text-black">Holiday hours coming soon!</p>
             <div className="flex items-center space-x-3">
               <div className="w-10 h-10 bg-black rounded-full flex items-center justify-center">
                 <svg
@@ -71,10 +73,10 @@ export function Contact({
               <div>
                 <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-brand">Phone</p>
                 <a
-                  href="sms:+17739517992"
-                  className="text-black hover:text-gray-700 transition-colors text-left text-sm sm:text-md"
+                  href={`sms:${BUSINESS_INFO.phone.replace(/[^+\d]/g, "")}`}
+                  className="font-bold text-black hover:text-gray-700 transition-colors text-left text-sm sm:text-md"
                 >
-                  +1 (773) 951-7992
+                  {BUSINESS_INFO.phone}
                 </a>
               </div>
             </div>
@@ -98,10 +100,10 @@ export function Contact({
               <div>
                 <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-brand">Email</p>
                 <a
-                  href="mailto:EcclectionChicago@gmail.com"
-                  className="text-black hover:text-gray-700 transition-colors text-left text-sm sm:text-md"
+                  href={`mailto:${BUSINESS_INFO.email}`}
+                  className="font-bold text-black hover:text-gray-700 transition-colors text-left text-sm sm:text-md"
                 >
-                  EcclectionChicago@gmail.com
+                  {BUSINESS_INFO.email}
                 </a>
               </div>
             </div>
@@ -130,11 +132,16 @@ export function Contact({
               </div>
               <div>
                 <p className="sm:text-lg text-xs sm:text-md font-medium text-black font-brand">Address</p>
-                <p className="text-black text-left text-sm sm:text-md">
-                  6059 W. Irving Park Road, Chicago, IL 60634
+                <p className="font-bold text-black text-left text-sm sm:text-md">
+                  {BUSINESS_INFO.address.street}, {BUSINESS_INFO.address.city}, {BUSINESS_INFO.address.state} {BUSINESS_INFO.address.zip}
                 </p>
               </div>
             </div>
+          </div>
+          <div className="mt-6 space-y-4 text-black">
+            <p className="font-bold">Fun finds starting at just 95 cents!</p>
+            <p>In-store shopping only. No online shop or phone orders.</p>
+            <p>Follow us on <a className="text-black underline font-bold" href={SOCIAL_URLS.instagram}>Instagram</a>, <a className="text-black underline font-bold" href={SOCIAL_URLS.facebook}>Facebook</a> and <a className="text-black underline font-bold" href={SOCIAL_URLS.tiktok}>TikTok</a> for current specials, updates and events!</p>
           </div>
         </Card>
         <div className="w-full h-96 md:h-auto">

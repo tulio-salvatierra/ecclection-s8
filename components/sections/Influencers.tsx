@@ -1,57 +1,25 @@
 "use client";
 import { useFadeAnimation } from "@/app/hooks/useFadeAnimtion";
+import { BUSINESS_INFO } from "@/lib/constants";
 import React from "react";
 
 export default function Influencers() {
   const ref = React.useRef<HTMLElement>(null);
   useFadeAnimation(ref);
-
   return (
-    <section
-      ref={ref}
-      style={{
-        backgroundImage: 'url("/texture.jpg")',
-        backgroundPosition: "center",
-        backgroundSize: "cover",
-      }}
-      className="h-auto min-w-screen flex items-between justify-between section-pad"
-    >
-      <div className=" text-[#111111] fade-in h-auto w-full px-4">
-        {/* Top headline */}
-        <h1 className="mx-auto fade-in mt-4 sm:text-[7rem] text-[4rem] leading-tight text-left sm:text-left font-extrabold tracking-tighter">
-          CALLING ANY INFLUENCERS 📣
-        </h1>
-
-        {/* Bottom content row */}
-        <div className=" sm:mt-5 h-auto grid grid-cols-1 md:grid-cols-2 items-start justify-between gap-10">
-          {/* Left: avatars + small text */}
-
-          <div
-            className="flex items-center gap-4 fade-in"
-            style={{ backgroundImage: `url(/Artists_spot.mp4)` }}
-          >
-            <video
-              src="/Artists_spot.mp4"
-              className="rounded-l-md object-fit  border border-black"
-              autoPlay
-              loop
-              muted
-            />
-          </div>
-
-          {/* Right: copy + button */}
-          <div className="sm:max-w-sm fade-in">
-            <p className="text-lg font-secondary text-white mb-8 leading-5 p-1">
-              We’d love to have you at Ecclection! Funky little businesses like
-              ours stick around because the community lifts us up — and
-              influencers like you make a HUGE difference. Any peeps with a
-              couple thousand followers or more, come by and show us some love!
-              You get something cool and unique for your world, we get a little
-              boost for ours… everybody wins!
-            </p>
-            <p className="text-lg font-secondary text-white mb-8 leading-5 p-1">
-              Come by! We'd love to have you!
-            </p>
+    <section ref={ref} className="section-pad" style={{ backgroundImage: 'url("/texture.jpg")', backgroundPosition: "center", backgroundSize: "cover" }}>
+      <div className="container fade-in">
+        <h2 className="text-3xl md:text-5xl font-extrabold mb-8">Help our little shop grow!</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+          <video src="/Artists_spot.mp4" className="w-full rounded-md border border-black" autoPlay loop muted playsInline preload="metadata" />
+          <div className="space-y-6 text-lg text-white leading-relaxed bg-black/80 p-6 rounded-md">
+            <p>Ecclection is a small, independent, woman-owned, funky little corner shop with big love for art, community, and all things wonderfully unusual!</p>
+            <p>We believe small businesses make neighborhoods more interesting, colorful, and connected. If you love what we're doing, please help us spread the word! Tell your friends, bring someone new in, share us on social media, or simply stop in and say hello. Every little bit of support means the world to us!</p>
+            <h3 className="text-2xl font-extrabold">Calling all local influencers and content creators!</h3>
+            <p>Have a following and a love for unique finds, vintage treasures, local art, or quirky little places? We'd love to collaborate! We're happy to offer merchandise in exchange for some creative social media love and exposure.</p>
+            <p>Help us keep our little corner of Portage Park weird, wonderful, affordable, and thriving!</p>
+            <p><strong>Shop small. Share the love. Keep it funky!</strong></p>
+            <p>Get in touch: <a className="text-white underline break-words" href={`mailto:${BUSINESS_INFO.email}`}>{BUSINESS_INFO.email.toLowerCase()}</a></p>
           </div>
         </div>
       </div>

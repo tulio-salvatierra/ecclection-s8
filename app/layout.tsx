@@ -2,7 +2,6 @@
 import "./globals.css"; // tailwind or your global CSS
 import type { Metadata } from "next";
 import { Header } from "@/components/sections/Header";
-import { StoreHoursTicker } from "@/components/sections/StoreHoursTicker";
 
 import { ClientEffects } from "@/components/SoundOnScroll/ClientFX";
 import { Inter, Quintessential, Raleway, Pirata_One } from "next/font/google";

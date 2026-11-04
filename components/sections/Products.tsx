@@ -88,6 +88,9 @@ export function ProductsShowcase() {
             </div>
           ))}
         </div>
+        <p className="fade-in max-w-3xl mx-auto mt-10 text-lg text-white leading-relaxed">
+          We don't buy items outright, but we're open to bartering and gladly accept donations of items that fit our vibe and are too cool to toss. And of course, leather jackets &amp; purses, gold and silver are always welcome!
+        </p>
       </div>
     </section>
   );
