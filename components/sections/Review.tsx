@@ -62,10 +62,12 @@ export function Review() {
     title: "New Portage Park Shop Ecclection Is Stacked With Local Artwork, Vintage Finds And More",
     excerpt:
       "The owner of a funky and colorful resale shop filled to the brim with affordable goods and trinkets wants to increase business and community on the western end of Portage Park",
-    date: "March 2024",
+    date: "November 2023",
     url: "https://blockclubchicago.org/2023/11/21/portage-park-shop-ecclection-is-stacked-with-local-artwork-vintage-finds-and-holiday-collections/",
     imageSrc: "/article.png",
   },
+  // Pending Julie's link — do not publish until supplied:
+  // { publication: "Portage Park Chamber of Commerce", title: "Shop introduction", url: "" },
 ]
   const googleReviews = [
     {

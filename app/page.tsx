@@ -4,6 +4,8 @@ import SoundOnScroll from "@/components/SoundOnScroll/SoundOnScroll";
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 
+const InstagramPhotos = dynamic(() => import("@/components/sections/InstagramPhotos").then(mod => ({ default: mod.InstagramPhotos })), { ssr: true });
+
 // Lazy load below-the-fold components
 const ProductsShowcase = dynamic(() => import("@/components/sections/Products").then(mod => ({ default: mod.ProductsShowcase })), { ssr: true });
 const Review = dynamic(() => import("@/components/sections/Review").then(mod => ({ default: mod.Review })), { ssr: true });
@@ -101,6 +103,7 @@ export default async function HomePage() {
       <Hero  />
       <ProductsShowcase />
       <Review />
+      <InstagramPhotos />
       <Influencers />
       <Contact heading="Come Find Us!" cards={[]} />
     </>
