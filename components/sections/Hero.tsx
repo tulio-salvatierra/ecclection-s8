@@ -6,7 +6,6 @@ import { useSpawnImagesOnMove } from "@/app/hooks/useSpawnImagesOnMove";
 import { CAROUSEL_IMAGES } from "@/data/carouselImages";
 import React, { useRef } from "react";
 
-import ShinyText from "@/components/ShinyText";
 import "@/components/SpawnImages.css";
 
 export function Hero() {
@@ -26,44 +25,8 @@ export function Hero() {
           "leading-none font-extrabold tracking-wider",
           "text-cyan-400",
         )}
-        <ShinyText
-          text="A whimsical treasure trove in Portage Park..."
-          speed={4.4}
-          delay={0.2}
-          color="#06B6D4"
-          shineColor="#ffffff"
-          spread={155}
-          direction="left"
-          yoyo
-          pauseOnHover={false}
-          disabled={false}
-        />
-        <p className="fade-in sm:w-1/2 mt-8 mb-4 text-left mx-auto font-inter text-xl md:text-2xl text-white p-2">
-          Where you lose yourself in{" "}
-          <ShinyText
-            text="AFFORDABLE"
-            color="#06B6D4"
-            shineColor="#ffffff"
-            spread={155}
-            direction="left"
-            yoyo
-            pauseOnHover={false}
-            disabled={false}
-          />{" "}
-          local art, rescued and vintage treasures, American Science Surplus
-          Salvage, as well as Funky Fashions and Tees, Gag Gifts, Jewelry and so
-          much{" "}
-          <ShinyText
-            text="MORE!!!"
-            color="#06B6D4"
-            shineColor="#ffffff"
-            spread={155}
-            direction="left"
-            yoyo
-            pauseOnHover={false}
-            disabled={false}
-          />
-          
+        <p className="max-w-3xl mt-8 mb-4 text-left mx-auto text-xl md:text-2xl text-white px-4 leading-relaxed">
+          Step into Ecclection, a whimsical treasure trove in Chicago's Portage Park! Discover affordable local art, rescued and vintage treasures, funky fashions, quirky gifts, spiritual finds, and curious oddities. From the beautiful to the bizarre, the practical to the peculiar, our fun, funky and friendly little shop celebrates creativity, sustainability, individuality and community. There's always something you didn't know you needed!
         </p>
 
         <div className="relative grid h-full place-items-center text-center px-4">
