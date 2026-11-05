@@ -26,7 +26,7 @@ export function Hero() {
           "text-cyan-400",
         )}
         <p className="max-w-3xl mt-8 mb-4 text-left mx-auto text-xl md:text-2xl text-white px-4 leading-relaxed">
-          Step into Ecclection, a whimsical treasure trove in Chicago's Portage Park! Discover affordable local art, rescued and vintage treasures, funky fashions, quirky gifts, spiritual finds, and curious oddities. From the beautiful to the bizarre, the practical to the peculiar, our fun, funky and friendly little shop celebrates creativity, sustainability, individuality and community. There's always something you didn't know you needed!
+          A whimsical treasure trove in Chicago's Portage Park, where there's always something unexpected waiting to be discovered! Lose yourself in affordable local art, rescued and vintage treasures, American Science &amp; Surplus salvage, funky fashions, unique jewelry, pretty shiny things, quirky gifts, spiritual finds, curious oddities, and all sorts of fun little gidgets, gadgets and goodies! From the beautiful to the bizarre, the practical to the peculiar, our fun, funky and friendly little shop celebrates creativity, sustainability, individuality and community. There's always something you didn't know you needed!
         </p>
 
         <div className="relative grid h-full place-items-center text-center px-4">
